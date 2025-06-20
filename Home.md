@@ -1,8 +1,12 @@
 Welcome to the CustomFishing wiki!
 
 
+The following is the general example:
+
+
 ## Example
 
+```
 import crafttweaker.item.IItemStack;
 import crafttweaker.liquid.ILiquidStack;
 import mods.customfishing.FishingBulider;
@@ -41,4 +45,5 @@ FishingBulider.create(<fluid:lava>, <minecraft:redstone_lamp>)
 
 //old method
 FishingInCustomLiquid.inLiquidItemChancePoolDimBiome(<liquid:lava>, "", <minecraft:book>, 0.9F, "minecraft:plains", null);
+```
 
