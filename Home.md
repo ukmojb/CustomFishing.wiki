@@ -16,21 +16,21 @@ import crafttweaker.entity.IEntityLivingBase;
 //During the day, 50% of the items in the lootable "minecraft:chests/end_city_treasure" are caught in pyrotheum, and diamonds are needed as bait
 FishingBulider.create(<fluid:pyrotheum>, "minecraft:chests/end_city_treasure")
       .setChance(0.5F)
-      .setFishBait(<minecraft:diamond>)
+      .addFishBait(<minecraft:diamond>)
       .setDay(true)
       .register();
 
 //During the day, 50% of the items in the lootable "minecraft:chests/village_blacksmith" are caught in redstone, and diamonds are needed as bait
 FishingBulider.create(<fluid:redstone>, "minecraft:chests/village_blacksmith")
       .setChance(0.5F)
-      .setFishBait(<minecraft:diamond>)
+      .addFishBait(<minecraft:diamond>)
       .setDay(true)
       .register();
 
 //During the night, 40% of book is caught in water, and diamonds are needed as bait
 FishingBulider.create(<fluid:water>, <minecraft:book>)
       .setChance(0.4F)
-      .setFishBait(<minecraft:diamond>)
+      .addFishBait(<minecraft:diamond>)
       .setDay(false)
       .register();
 
@@ -43,7 +43,7 @@ for e in game.entities {
 //During the day, 80% of redstone lamp is caught in water, and diamonds are needed as bait
 FishingBulider.create(<fluid:lava>, <minecraft:redstone_lamp>)
       .setChance(0.8F)
-      .setFishBait(<minecraft:diamond>)
+      .addFishBait(<minecraft:diamond>)
       .setDay(true)
       .register();
 
