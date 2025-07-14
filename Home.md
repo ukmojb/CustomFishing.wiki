@@ -40,6 +40,11 @@ for e in game.entities {
           .register();
 }
 
+//Fished up a Charged Creeper from the water!
+FishingBulider.create(<fluid:water>, <entity:minecraft:creeper>)
+          .setEntityData({powered : true})
+          .register();
+
 //During the day, 80% of redstone lamp is caught in water, and diamonds are needed as bait
 FishingBulider.create(<fluid:lava>, <minecraft:redstone_lamp>)
       .setChance(0.8F)
